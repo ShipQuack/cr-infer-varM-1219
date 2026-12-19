@@ -1,0 +1,5 @@
+---
+Checks: '-*,clang-analyzer-core.*,readability-identifier-length'
+ExtraArgsBefore:
+  - '-fplugin=./loader_sys.so'
+...
